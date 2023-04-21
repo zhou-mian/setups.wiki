@@ -1,3 +1,2 @@
 Welcome to the setup-scripts wiki!
-
-Articles detailing several setup processes can be accessed here.
+Instructions on several setup processes can be accessed here.
