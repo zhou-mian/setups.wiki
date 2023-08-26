@@ -1,5 +1,5 @@
 Show all driver packages which apply to the current system
-`sudo ubuntu-drivers list`
+```sudo ubuntu-drivers list```
 
 Display all OEM enablement packages which apply to this system
 `sudo ubuntu-drivers list-oem`
